@@ -1,0 +1,7 @@
+Trong Spring Boot, khi sử dụng các thư viện thuộc hệ sinh thái Spring, thường không cần khai báo version vì Spring Boot đã quản lý sẵn thông qua cơ chế dependency management.
+
+Cụ thể, Spring Boot sử dụng một BOM (Bill of Materials) để định nghĩa sẵn phiên bản tương thích của các thư viện. Khi thêm dependency, hệ thống sẽ tự động chọn version phù hợp, giúp:
+
+* Tránh xung đột phiên bản
+* Đảm bảo các thư viện hoạt động ổn định với nhau
+* Giảm lỗi cấu hình thủ công
